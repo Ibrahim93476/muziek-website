@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>FAQ - Joost Klein fansite</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="logo" href="index.html">Joost Klein</a>
+    <nav aria-label="Hoofdmenu">
+      <a href="index.html">Home</a>
+      <a href="informatie.html">Informatie</a>
+      <a href="uitgebreid.html">Makers</a>
+      <a href="galerij.html">Galerij</a>
+      <a href="faq.html" aria-current="page">FAQ</a>
+    </nav>
+    <button id="themeKnop" type="button" aria-pressed="false">Donker</button>
+  </header>
+
+  <main>
+    <section>
+      <h1 class="paginatitel">Veelgestelde vragen</h1>
+      <p>Klik op een vraag om het antwoord te zien. Klik nog een keer om het antwoord te verbergen.</p>
+      <div id="faqLijst" class="faq"></div>
+    </section>
+
+    <section id="vraag">
+      <h2>Stel je eigen vraag</h2>
+      <form id="vraagFormulier" novalidate>
+        <label for="naam">Naam</label>
+        <input id="naam" name="naam" type="text" required autocomplete="name">
+        <label for="email">E-mailadres</label>
+        <input id="email" name="email" type="email" required autocomplete="email">
+        <label for="vraagTekst">Je vraag</label>
+        <textarea id="vraagTekst" name="vraag" rows="4" required></textarea>
+        <button type="submit" class="knop">Versturen</button>
+      </form>
+      <p id="formMelding" class="melding" role="status"></p>
+    </section>
+  </main>
+
+  <footer>
+    <p>Schoolproject van Ibrahim en Yahor. Bronnen: Wikipedia, NOS en VRT NWS.</p>
+    <p>Dit is een fansite en niet de officiële website van Joost Klein.</p>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>

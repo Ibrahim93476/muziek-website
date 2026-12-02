@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Galerij - Joost Klein fansite</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="logo" href="index.html">Joost Klein</a>
+    <nav aria-label="Hoofdmenu">
+      <a href="index.html">Home</a>
+      <a href="informatie.html">Informatie</a>
+      <a href="uitgebreid.html">Makers</a>
+      <a href="galerij.html" aria-current="page">Galerij</a>
+      <a href="faq.html">FAQ</a>
+    </nav>
+    <button id="themeKnop" type="button" aria-pressed="false">Donker</button>
+  </header>
+
+  <main>
+    <section>
+      <h1 class="paginatitel">Galerij</h1>
+      <p>Klik op een afbeelding om hem te vergroten. Met de knop Download bewaar je een afbeelding voor persoonlijk gebruik.</p>
+      <p id="galerijMelding" class="melding" role="status"></p>
+      <div id="galerij" class="galerij"></div>
+    </section>
+
+    <section id="video">
+      <h2>Video</h2>
+      <video id="speler" controls preload="none" playsinline>
+        <source src="preview.mp4" type="video/mp4">
+      </video>
+      <p><button id="afspeelKnop" type="button" class="knop">Afspelen</button></p>
+      <p id="videoMelding" class="melding" role="status"></p>
+    </section>
+  </main>
+
+  <div id="lightbox" class="lightbox" hidden>
+    <button id="sluitKnop" type="button" aria-label="Sluiten">Sluiten</button>
+    <img id="grootBeeld" alt="">
+  </div>
+
+  <footer>
+    <p>Schoolproject van Ibrahim en Yahor. Bronnen: Wikipedia, NOS en VRT NWS.</p>
+    <p>Dit is een fansite en niet de officiële website van Joost Klein.</p>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
