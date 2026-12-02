@@ -1,0 +1,204 @@
+:root {
+  --ink: #121212;
+  --paper: #fafaf7;
+  --card: #ffffff;
+  --tint: #e8eefb;
+  --blue: #1b3f9b;
+  --accent: #1b3f9b;
+  --red: #d7263d;
+  --line: #d6dae6;
+  --kop: "Arial Black", "Helvetica Neue", Arial, sans-serif;
+  --tekst: "Segoe UI", Roboto, Arial, sans-serif;
+}
+
+body.dark {
+  --ink: #f2f2ee;
+  --paper: #0f1220;
+  --card: #161b33;
+  --tint: #1a2140;
+  --accent: #8fb0ff;
+  --line: #2a3158;
+}
+
+* { box-sizing: border-box; }
+
+html { scroll-behavior: smooth; }
+
+body {
+  margin: 0;
+  font-family: var(--tekst);
+  font-size: 1.05rem;
+  line-height: 1.65;
+  background: var(--paper);
+  color: var(--ink);
+}
+
+a { color: var(--accent); }
+a:focus-visible, button:focus-visible { outline: 3px solid var(--red); outline-offset: 3px; }
+
+.topbar {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  padding: 12px 24px;
+  background: var(--paper);
+  border-bottom: 2px solid var(--ink);
+}
+
+.logo {
+  font-family: var(--kop);
+  font-size: 1.15rem;
+  color: var(--ink);
+  text-decoration: none;
+  margin-right: auto;
+}
+
+.topbar nav a {
+  margin-left: 18px;
+  color: var(--ink);
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.topbar nav a:hover { color: var(--red); }
+
+#themeKnop {
+  padding: 6px 14px;
+  border: 2px solid var(--ink);
+  border-radius: 20px;
+  background: transparent;
+  color: var(--ink);
+  font-weight: 600;
+  cursor: pointer;
+}
+
+main { max-width: 1000px; margin: 0 auto; padding: 0 24px; }
+
+section { padding: 48px 0; scroll-margin-top: 70px; }
+
+h1 {
+  font-family: var(--kop);
+  font-size: clamp(3rem, 9vw, 5.5rem);
+  line-height: 1;
+  margin: 0 0 16px;
+}
+
+h2 {
+  font-family: var(--kop);
+  font-size: 2rem;
+  margin: 0 0 12px;
+  padding-bottom: 8px;
+  border-bottom: 4px solid var(--red);
+  display: inline-block;
+}
+
+h3 { margin: 28px 0 10px; font-size: 1.15rem; }
+
+.hero {
+  display: grid;
+  grid-template-columns: 1.3fr 1fr;
+  gap: 40px;
+  align-items: center;
+  padding-top: 56px;
+}
+
+.lead { font-size: 1.3rem; font-weight: 600; margin: 0 0 12px; }
+
+.knop {
+  margin-top: 8px;
+  padding: 12px 22px;
+  border: none;
+  border-radius: 8px;
+  background: var(--red);
+  color: #ffffff;
+  font-size: 1rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.knop:hover { filter: brightness(1.1); }
+
+.uitkomst { min-height: 1.6em; font-weight: 600; }
+
+.vlag {
+  aspect-ratio: 3 / 2;
+  border: 3px solid var(--ink);
+  border-radius: 6px;
+  background: repeating-linear-gradient(135deg, var(--blue) 0 34px, #ffffff 34px 68px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.bladen { display: flex; gap: 10px; }
+.bladen span {
+  width: 22px;
+  height: 22px;
+  background: var(--red);
+  border: 2px solid #ffffff;
+  transform: rotate(45deg);
+}
+
+.nummers, .albums, .linklijst { list-style: none; padding: 0; margin: 0; }
+
+.nummer {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 12px 4px;
+  border-bottom: 1px solid var(--line);
+}
+
+.nummer a { font-weight: 700; font-size: 1.1rem; }
+.nummer span { opacity: 0.75; text-align: right; }
+
+.albums { display: flex; flex-wrap: wrap; gap: 10px; }
+.albums li {
+  padding: 8px 16px;
+  background: var(--tint);
+  border-radius: 6px;
+  font-weight: 600;
+}
+
+.tijdlijn {
+  list-style: none;
+  padding: 0 0 0 22px;
+  margin: 20px 0 0;
+  border-left: 4px solid var(--blue);
+}
+
+.tijdlijn li { position: relative; padding: 0 0 22px 16px; max-width: 70ch; }
+.tijdlijn li::before {
+  content: "";
+  position: absolute;
+  left: -33px;
+  top: 8px;
+  width: 14px;
+  height: 14px;
+  background: var(--red);
+  border: 3px solid var(--paper);
+  border-radius: 50%;
+}
+.tijdlijn strong { display: block; font-family: var(--kop); }
+
+.linklijst li { padding: 8px 0; font-weight: 600; }
+
+footer {
+  margin-top: 24px;
+  padding: 28px 24px;
+  text-align: center;
+  background: var(--ink);
+  color: var(--paper);
+}
+footer p { margin: 4px 0; }
+
+@media (max-width: 720px) {
+  .hero { grid-template-columns: 1fr; }
+  .topbar { flex-wrap: wrap; gap: 8px 14px; padding: 10px 16px; }
+  .topbar nav a { margin: 0 14px 0 0; }
+  .nummer { flex-direction: column; gap: 2px; }
+  .nummer span { text-align: left; }
+}

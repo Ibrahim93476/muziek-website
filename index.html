@@ -2,12 +2,90 @@
 <html lang="nl">
 <head>
   <meta charset="UTF-8">
-  <title>Mijn muziekwebsite</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Joost Klein - Fansite</title>
+  <meta name="description" content="Een fansite over Joost Klein: muziek, verhaal en links.">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <h1>Welkom!</h1>
-  <p>Hier komt onze promotiewebsite.</p>
+  <header class="topbar">
+    <a class="logo" href="#top">Joost Klein</a>
+    <nav aria-label="Hoofdmenu">
+      <a href="#muziek">Muziek</a>
+      <a href="#verhaal">Verhaal</a>
+      <a href="#links">Links</a>
+    </nav>
+    <button id="themeKnop" type="button" aria-pressed="false">Donker</button>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="hero-tekst">
+        <h1>Joost Klein</h1>
+        <p class="lead">Rapper, zanger en voormalig YouTuber uit Friesland.</p>
+        <p>Hij maakt hiphop met invloeden uit drum-and-bass, hardstyle en gabber. Op het podium draagt hij vaak een wit overhemd met zwarte stropdas en zwaait hij regelmatig met de Friese vlag.</p>
+        <button id="randomKnop" type="button" class="knop">Verras me met een nummer</button>
+        <p id="randomUitkomst" class="uitkomst" aria-live="polite"></p>
+      </div>
+      <div class="vlag" aria-hidden="true">
+        <div class="bladen">
+          <span></span><span></span><span></span><span></span><span></span><span></span><span></span>
+        </div>
+      </div>
+    </section>
+
+    <section id="muziek">
+      <h2>Muziek</h2>
+      <p>Klik op een nummer om het op YouTube te zoeken.</p>
+
+      <h3>Nummers</h3>
+      <ul class="nummers">
+        <li class="nummer"><a href="https://www.youtube.com/results?search_query=Joost+Klein+Europapa" target="_blank" rel="noopener">Europapa</a><span>Nederlandse inzending Songfestival 2024</span></li>
+        <li class="nummer"><a href="https://www.youtube.com/results?search_query=Joost+Klein+Trafik" target="_blank" rel="noopener">Trafik!</a><span>met Käärijä</span></li>
+        <li class="nummer"><a href="https://www.youtube.com/results?search_query=Joost+Klein+Mayo+No+Fries" target="_blank" rel="noopener">Mayo, No Fries!</a><span>met bbno$</span></li>
+        <li class="nummer"><a href="https://www.youtube.com/results?search_query=Joost+Klein+Bus+Gemist" target="_blank" rel="noopener">Bus Gemist</a><span>met Mick Spek</span></li>
+        <li class="nummer"><a href="https://www.youtube.com/results?search_query=Joost+Klein+Albino" target="_blank" rel="noopener">Albino</a><span>titelnummer van het album</span></li>
+      </ul>
+
+      <h3>Albums</h3>
+      <ul class="albums">
+        <li>1983</li>
+        <li>Joost Klein 7</li>
+        <li>Albino</li>
+        <li>Albino Sports, Vol. 1</li>
+        <li>Fryslân</li>
+      </ul>
+    </section>
+
+    <section id="verhaal">
+      <h2>Het verhaal</h2>
+      <p>Joost Klein werd in 1997 geboren in Leeuwarden en groeide op in het dorp Britsum, vlak daarbij. Dit zijn een paar belangrijke momenten uit zijn carrière.</p>
+      <ol class="tijdlijn">
+        <li><strong>Als kind</strong> Hij begint een YouTube-kanaal onder de naam EenhoornJoost.</li>
+        <li><strong>2017</strong> Hij tekent zijn eerste platencontract bij het label TopNotch.</li>
+        <li><strong>2020</strong> Hij brengt het album Joost Klein 7 uit met zeven nummers.</li>
+        <li><strong>2023</strong> Hij wint de Popprijs.</li>
+        <li><strong>2024</strong> Hij doet met Europapa mee aan het Eurovisie Songfestival. Hij wordt gediskwalificeerd na een incident achter de schermen. Het onderzoek wordt later stilgelegd vanwege gebrek aan bewijs.</li>
+        <li><strong>2026</strong> Hij begint aan een grote wereldtour langs 33 steden, onder andere in Buenos Aires en Sydney en op Coachella.</li>
+      </ol>
+    </section>
+
+    <section id="links">
+      <h2>Links</h2>
+      <ul class="linklijst">
+        <li><a href="https://joostklein.eu" target="_blank" rel="noopener">Website van Joost Klein</a></li>
+        <li><a href="https://www.youtube.com/results?search_query=Joost+Klein" target="_blank" rel="noopener">Joost Klein op YouTube</a></li>
+        <li><a href="https://open.spotify.com/search/Joost%20Klein" target="_blank" rel="noopener">Joost Klein op Spotify</a></li>
+        <li><a href="https://en.wikipedia.org/wiki/Joost_Klein" target="_blank" rel="noopener">Joost Klein op Wikipedia</a></li>
+      </ul>
+    </section>
+  </main>
+
+  <footer>
+    <p>Schoolproject van Ibrahim en Yahor. Bronnen: Wikipedia, NOS en VRT NWS.</p>
+    <p>Dit is een fansite en niet de officiële website van Joost Klein.</p>
+  </footer>
+
   <script src="script.js"></script>
 </body>
 </html>
