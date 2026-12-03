@@ -270,3 +270,29 @@ footer p { margin: 4px 0; }
   .nummer { flex-direction: column; gap: 2px; }
   .nummer span { text-align: left; }
 }
+.onderhoud-melding {
+  background-color: #78350f;
+  border: 1px solid #f59e0b;
+  color: #fef3c7;
+  padding: 1rem 1.25rem;
+  border-radius: 8px;
+  margin: 1rem 0;
+  font-weight: 600;
+}
+
+.info-blok {
+  margin-top: 1.5rem;
+  padding: 1.25rem;
+  border-radius: 10px;
+}
+
+.info-blok h2 {
+  margin-top: 0.75rem;
+  margin-bottom: 0.5rem;
+}
+
+.info-blok ul {
+  padding-left: 1.25rem;
+  display: grid;
+  gap: 0.4rem;
+}
