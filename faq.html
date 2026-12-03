@@ -2,7 +2,7 @@
 <html lang="nl">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>FAQ - Joost Klein fansite</title>
   <link rel="stylesheet" href="style.css">
 </head>
@@ -16,35 +16,51 @@
       <a href="galerij.html">Galerij</a>
       <a href="faq.html" aria-current="page">FAQ</a>
     </nav>
-    <button id="themeKnop" type="button" aria-pressed="false">Donker</button>
   </header>
 
   <main>
-    <section>
-      <h1 class="paginatitel">Veelgestelde vragen</h1>
-      <p>Klik op een vraag om het antwoord te zien. Klik nog een keer om het antwoord te verbergen.</p>
-      <div id="faqLijst" class="faq"></div>
+    <section class="faq-lijst">
+      <h1>Veelgestelde vragen</h1>
+
+      <details>
+        <summary>Waarom is deze fansite gemaakt?</summary>
+        <p>Deze website is gemaakt als schoolproject voor Software Developer (Periode 2) op MBO Utrecht door Ibrahim Alakel (344114@student.mboutrecht.nl).</p>
+      </details>
+
+      <details>
+        <summary>Is dit de officiële website van Joost Klein?</summary>
+        <p>Nee, dit is een onofficiële fansite gemaakt voor een schoolopdracht.</p>
+      </details>
+
+      <details>
+        <summary>Waar kan ik meer informatie en bronnen vinden?</summary>
+        <p>Op de pagina's Informatie, Galerij en Makers vind je meer details en bronvermeldingen.</p>
+      </details>
     </section>
 
-    <section id="vraag">
-      <h2>Stel je eigen vraag</h2>
-      <form id="vraagFormulier" novalidate>
-        <label for="naam">Naam</label>
-        <input id="naam" name="naam" type="text" required autocomplete="name">
-        <label for="email">E-mailadres</label>
-        <input id="email" name="email" type="email" required autocomplete="email">
-        <label for="vraagTekst">Je vraag</label>
-        <textarea id="vraagTekst" name="vraag" rows="4" required></textarea>
-        <button type="submit" class="knop">Versturen</button>
+    <section class="vraag-sectie" id="vraag">
+      <h2>Stel een vraag</h2>
+      <form id="vraagFormulier">
+        <label for="naamVraag">Naam</label>
+        <input id="naamVraag" name="naam" type="text" required autocomplete="name" value="Ibrahim Alakel" placeholder="Jouw naam">
+
+        <label for="emailVraag">E-mailadres</label>
+        <input id="emailVraag" name="email" type="email" required autocomplete="email" value="344114@student.mboutrecht.nl" placeholder="naam@voorbeeld.nl">
+
+        <label for="berichtVraag">Jouw vraag</label>
+        <textarea id="berichtVraag" name="vraag" rows="4" required placeholder="Typ hier je vraag..."></textarea>
+
+        <button type="submit" class="knop">Verstuur vraag</button>
       </form>
-      <p id="formMelding" class="melding" role="status"></p>
+      <p id="vraagMelding" class="melding" role="status"></p>
     </section>
   </main>
 
   <footer>
-    <p>Schoolproject van Ibrahim en Yahor. Bronnen: Wikipedia, NOS en VRT NWS.</p>
+    <p>Schoolproject van Ibrahim Alakel (344114@student.mboutrecht.nl) en Yahor. Bronnen: Wikipedia, NOS en VRT NWS.</p>
     <p>Dit is een fansite en niet de officiële website van Joost Klein.</p>
   </footer>
+
   <script src="script.js"></script>
 </body>
 </html>
